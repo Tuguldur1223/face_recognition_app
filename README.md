@@ -3,7 +3,7 @@
 This is a **Computer Vision** project built with Python, OpenCV, and PyTorch.  
 It includes **image classification, object detection, and face recognition** features.  
 The project is packaged with **Docker** and **Conda**, making it easy to run anywhere.
-
+You can do this by inserting an image into the img field and typing the file name of your image instead of writing Bill Gates in the **name == "bill gates"** field.
 ---
 
 ## ✨ Features
